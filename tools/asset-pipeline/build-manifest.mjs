@@ -33,7 +33,7 @@ const OUT = join(REPO, "public", "anatomy", "manifest.json");
 
 const ATTRIBUTION =
   "Meshes adapted from Z-Anatomy (CC BY-SA 4.0), itself derived from " +
-  "BodyParts3D / DBCLS (CC BY-SA 2.1 JP). See NOTICE.";
+  "BodyParts3D, © DBCLS (CC BY 4.0). See NOTICE.";
 
 /** The same credit in one line, for the footer of an exported image. */
 const CREDIT = "Z-Anatomy / BodyParts3D (DBCLS)";

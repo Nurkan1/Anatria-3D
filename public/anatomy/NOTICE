@@ -18,15 +18,33 @@ Attribution chain
 -----------------
 
 1. BodyParts3D
-   The Database Center for Life Science (DBCLS), Japan
-   Licensed under Creative Commons Attribution-ShareAlike 2.1 Japan
-   https://creativecommons.org/licenses/by-sa/2.1/jp/
+   "BodyParts3D, © The Database Center for Life Science licensed under CC
+   Attribution 4.0 International" — the wording DBCLS asks for.
+   https://creativecommons.org/licenses/by/4.0/
+   https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+   DBCLS moved the database to CC BY 4.0 on 2025-02-27. Earlier releases were
+   published under CC BY-SA 2.1 Japan
+   (https://creativecommons.org/licenses/by-sa/2.1/jp/).
 
 2. Z-Anatomy — the libre 3D atlas of anatomy
-   Derived from BodyParts3D.
+   Z-Anatomy EI. Derived from BodyParts3D.
+   3D models and anatomy: Kousaku Okubo, Gauthier Kervyn, Colline Brassard, Christophe Céleste.
    Licensed under Creative Commons Attribution-ShareAlike 4.0 International
    https://creativecommons.org/licenses/by-sa/4.0/
    https://www.z-anatomy.com/
+   Licence and attribution request: https://docs.google.com/document/d/1peWW_7IiVgTTAwcI_auv38YSJ6qGWRuTMxzzhkRpXIk/
+
+   Z-Anatomy lists these as reference models for its human model and asks that
+   they be credited:
+
+     - "Brainder" and "White matter" — University of Washington
+     - "Cranial Nerves and Foramina" — University of Dundee, CAHID — CC BY 4.0
+     - "Anatomy of the Inner Ear" — University of Dundee School of Medicine —
+       CC BY-NC-SA 4.0
+     - "Kidney" — Lissie Cowley — CC BY-NC 4.0
+
+   Anatria3D received none of these reference models itself; what it adapts is
+   the published Z-Anatomy human model.
 
 3. Anatria3D adaptations
    The .glb files here are adaptations of the Z-Anatomy meshes, produced by a

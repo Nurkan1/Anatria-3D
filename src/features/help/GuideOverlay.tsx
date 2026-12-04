@@ -1889,8 +1889,11 @@ const SECTIONS: Section[] = [
         </p>
         <Rows
           rows={[
-            ["BodyParts3D", "The Database Center for Life Science (DBCLS), Japan — CC BY-SA 2.1 JP"],
-            ["Z-Anatomy", "The libre 3D atlas of anatomy, derived from BodyParts3D — CC BY-SA 4.0"],
+            ["BodyParts3D", "© The Database Center for Life Science (DBCLS), Japan — CC BY 4.0"],
+            [
+              "Z-Anatomy",
+              "The libre 3D atlas of anatomy, derived from BodyParts3D; 3D models and anatomy by Kousaku Okubo, Gauthier Kervyn, Colline Brassard, Christophe Céleste — CC BY-SA 4.0",
+            ],
             ["Terminologia Anatomica 2", "The Latin nomenclature, by way of Z-Anatomy's TA2 data"],
             ["Anatria3D", "Our adaptation: export, compression and stable identifiers — CC BY-SA 4.0"],
           ]}

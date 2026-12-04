@@ -782,8 +782,10 @@ synthesised shapes — and `public/anatomy/` holds two of them under **two
 different licences**:
 
 - `manifest.json` and `*_male.glb` are **CC BY-SA 4.0**, adapted from
-  [Z-Anatomy](https://www.z-anatomy.com/), which derives from BodyParts3D
-  (DBCLS, CC BY-SA 2.1 JP).
+  [Z-Anatomy](https://www.z-anatomy.com/) (Kousaku Okubo, Gauthier Kervyn, Colline Brassard, Christophe Céleste), which
+  derives from BodyParts3D (© DBCLS, CC BY 4.0 since 2025-02-27; CC BY-SA 2.1 JP
+  before). The full attribution chain, including the reference models Z-Anatomy
+  asks to be credited, is in `public/anatomy/NOTICE`.
 - `manifest_female.json` and `*_female.glb` are **CC BY 4.0**, from the
   [NIH Human Reference Atlas](https://humanatlas.io/), derived from the Visible
   Human Female (NLM).

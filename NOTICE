@@ -21,10 +21,14 @@ licences grant you over them.
 The male atlas — `manifest.json`, `*_male.glb` —
 Creative Commons Attribution-ShareAlike 4.0 International:
 
-  BodyParts3D — The Database Center for Life Science (DBCLS), Japan
-                CC BY-SA 2.1 Japan
+  BodyParts3D — © The Database Center for Life Science (DBCLS), Japan
+                CC BY 4.0 (CC BY-SA 2.1 Japan before 2025-02-27)
   Z-Anatomy   — the libre 3D atlas of anatomy, derived from BodyParts3D
+                Z-Anatomy EI; 3D models and anatomy by Kousaku Okubo, Gauthier Kervyn, Colline Brassard, Christophe Céleste
                 CC BY-SA 4.0 — https://www.z-anatomy.com/
+
+The reference models Z-Anatomy asks to be credited are listed in
+`anatomy/NOTICE`.
 
 Anatria3D's adaptations of those meshes are themselves CC BY-SA 4.0.
 Redistributing them requires preserving this attribution and keeping them under
